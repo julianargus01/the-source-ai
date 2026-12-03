@@ -5,120 +5,120 @@
       "url": "https://github.com/sponsors/elementalsouls",
       "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
       "language": "Python",
-      "stars": "32,423",
-      "momentum": "1,593 stars today"
+      "stars": "34,052",
+      "momentum": "1,418 stars today"
     },
     {
       "fullName": "sponsors/obra",
       "url": "https://github.com/sponsors/obra",
       "description": "An agentic skills framework & software development methodology that works.",
       "language": "Shell",
-      "stars": "330,998",
-      "momentum": "975 stars today"
+      "stars": "332,020",
+      "momentum": "906 stars today"
     },
     {
       "fullName": "HKUDS/CLI-Anything",
       "url": "https://github.com/HKUDS/CLI-Anything",
       "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
       "language": "Python",
-      "stars": "69,695",
-      "momentum": "578 stars today"
+      "stars": "70,347",
+      "momentum": "588 stars today"
     },
     {
       "fullName": "jingyaogong/minimind",
       "url": "https://github.com/jingyaogong/minimind",
       "description": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
       "language": "Python",
-      "stars": "74,602",
-      "momentum": "557 stars today"
+      "stars": "75,197",
+      "momentum": "512 stars today"
     },
     {
       "fullName": "cursor/plugins",
       "url": "https://github.com/cursor/plugins",
       "description": "Cursor plugin specification and official plugins",
       "language": "TypeScript",
-      "stars": "20,957",
-      "momentum": "232 stars today"
+      "stars": "21,298",
+      "momentum": "287 stars today"
     },
     {
       "fullName": "firecrawl/firecrawl",
       "url": "https://github.com/firecrawl/firecrawl",
       "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
       "language": "TypeScript",
-      "stars": "214,920",
-      "momentum": "842 stars today"
+      "stars": "216,007",
+      "momentum": "969 stars today"
     },
     {
       "fullName": "nginx/nginx",
       "url": "https://github.com/nginx/nginx",
       "description": "The official NGINX Open Source repository.",
       "language": "C",
-      "stars": "34,210",
-      "momentum": "130 stars today"
+      "stars": "34,324",
+      "momentum": "119 stars today"
     },
     {
       "fullName": "openvinotoolkit/openvino",
       "url": "https://github.com/openvinotoolkit/openvino",
       "description": "OpenVINO™ is an open source toolkit for optimizing and deploying AI inference",
       "language": "C++",
-      "stars": "13,545",
-      "momentum": "157 stars today"
+      "stars": "13,697",
+      "momentum": "128 stars today"
     },
     {
       "fullName": "sponsors/cathrynlavery",
       "url": "https://github.com/sponsors/cathrynlavery",
       "description": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
       "language": "HTML",
-      "stars": "77,510",
-      "momentum": "807 stars today"
+      "stars": "78,389",
+      "momentum": "761 stars today"
     },
     {
       "fullName": "mvanhorn/last30days-skill",
       "url": "https://github.com/mvanhorn/last30days-skill",
-      "description": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary",
+      "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
       "language": "Python",
-      "stars": "79,254",
-      "momentum": "691 stars today"
+      "stars": "80,042",
+      "momentum": "687 stars today"
     },
     {
       "fullName": "google-labs-code/stitch-skills",
       "url": "https://github.com/google-labs-code/stitch-skills",
       "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
       "language": "TypeScript",
-      "stars": "15,463",
-      "momentum": "399 stars today"
+      "stars": "16,008",
+      "momentum": "493 stars today"
     },
     {
       "fullName": "sponsors/mjmirza",
       "url": "https://github.com/sponsors/mjmirza",
       "description": "Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 128 documented rejection patterns and fixes, privacy manifest and Data safety checks, 117 tracked deadlines (EU AI Act, DSA, COPPA, age laws), and a skill for AI coding agents.",
       "language": "Shell",
-      "stars": "10,386",
-      "momentum": "395 stars today"
+      "stars": "10,849",
+      "momentum": "399 stars today"
     },
     {
       "fullName": "Tracer-Cloud/opensre",
       "url": "https://github.com/Tracer-Cloud/opensre",
       "description": "The open-source agent for CI/CD reliability.",
       "language": "Python",
-      "stars": "17,458",
-      "momentum": "303 stars today"
+      "stars": "17,895",
+      "momentum": "366 stars today"
     },
     {
       "fullName": "sponsors/toeverything",
       "url": "https://github.com/sponsors/toeverything",
       "description": "There can be more than Notion and Miro. AFFiNE(pronounced [ə‘fain]) is a next-gen knowledge base that brings planning, sorting and creating all together. Privacy first, open-source, customizable and ready to use.",
       "language": "TypeScript",
-      "stars": "81,511",
-      "momentum": "466 stars today"
+      "stars": "82,003",
+      "momentum": "448 stars today"
     },
     {
       "fullName": "XiaoYouChR/Ghost-Downloader-3",
       "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3",
       "description": "The only downloader you need. 下载器的集大成者。",
       "language": "Python",
-      "stars": "23,159",
-      "momentum": "771 stars today"
+      "stars": "24,089",
+      "momentum": "834 stars today"
     }
   ],
   "weekly": [
@@ -127,120 +127,120 @@
       "url": "https://github.com/backnotprop/plannotator",
       "description": "The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one click.",
       "language": "TypeScript",
-      "stars": "16,133",
-      "momentum": "1,222 stars this week"
+      "stars": "16,309",
+      "momentum": "1,177 stars this week"
     },
     {
       "fullName": "google-labs-code/stitch-skills",
       "url": "https://github.com/google-labs-code/stitch-skills",
       "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
       "language": "TypeScript",
-      "stars": "15,463",
-      "momentum": "2,622 stars this week"
+      "stars": "16,008",
+      "momentum": "2,668 stars this week"
     },
     {
       "fullName": "GoogleChrome/modern-web-guidance-src",
       "url": "https://github.com/GoogleChrome/modern-web-guidance-src",
       "description": "Keep your coding agent up to date with the latest web best practices",
       "language": "TypeScript",
-      "stars": "12,331",
-      "momentum": "1,487 stars this week"
+      "stars": "12,485",
+      "momentum": "1,420 stars this week"
     },
     {
       "fullName": "n8n-io/nod",
       "url": "https://github.com/n8n-io/nod",
       "description": "Open source personal agent with its own computer. It chases invoices, preps your calls and cancels trials on real websites, and asks before it acts. Runs on your machine with the model you choose. By n8n.",
       "language": "TypeScript",
-      "stars": "6,108",
-      "momentum": "2,504 stars this week"
+      "stars": "6,445",
+      "momentum": "2,709 stars this week"
     },
     {
       "fullName": "alibaba/open-code-review",
       "url": "https://github.com/alibaba/open-code-review",
       "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
       "language": "Go",
-      "stars": "57,832",
-      "momentum": "1,761 stars this week"
+      "stars": "58,003",
+      "momentum": "1,678 stars this week"
     },
     {
       "fullName": "mvanhorn/last30days-skill",
       "url": "https://github.com/mvanhorn/last30days-skill",
-      "description": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary",
+      "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
       "language": "Python",
-      "stars": "79,255",
-      "momentum": "4,939 stars this week"
+      "stars": "80,042",
+      "momentum": "4,684 stars this week"
     },
     {
       "fullName": "ChromeDevTools/chrome-devtools-mcp",
       "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
       "description": "Chrome DevTools for coding agents",
       "language": "TypeScript",
-      "stars": "60,161",
-      "momentum": "969 stars this week"
+      "stars": "60,324",
+      "momentum": "922 stars this week"
     },
     {
       "fullName": "tradermonty/claude-trading-skills",
       "url": "https://github.com/tradermonty/claude-trading-skills",
       "description": "Claude Code skills for equity investors and traders — market analysis, technical charting, economic calendars, screeners, and trading strategy development.",
       "language": "Python",
-      "stars": "9,443",
-      "momentum": "1,116 stars this week"
+      "stars": "9,605",
+      "momentum": "1,076 stars this week"
     },
     {
       "fullName": "ag-ui-protocol/ag-ui",
       "url": "https://github.com/ag-ui-protocol/ag-ui",
       "description": "AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.",
       "language": "TypeScript",
-      "stars": "22,453",
-      "momentum": "883 stars this week"
+      "stars": "22,550",
+      "momentum": "808 stars this week"
     },
     {
       "fullName": "meta/astryx",
       "url": "https://github.com/meta/astryx",
       "description": "An open source design system that's fully customizable and agent ready",
       "language": "TypeScript",
-      "stars": "34,379",
-      "momentum": "1,529 stars this week"
+      "stars": "34,651",
+      "momentum": "1,429 stars this week"
     },
     {
       "fullName": "pookjw/HermesEnabler",
       "url": "https://github.com/pookjw/HermesEnabler",
       "description": "Enable Hermès Watch Faces on any Apple Watch devices",
       "language": "Objective-C",
-      "stars": "2,744",
-      "momentum": "253 stars this week"
+      "stars": "2,775",
+      "momentum": "251 stars this week"
     },
     {
       "fullName": "we-promise/sure",
       "url": "https://github.com/we-promise/sure",
       "description": "The personal finance app for everyone (by everyone)",
       "language": "Ruby",
-      "stars": "18,772",
-      "momentum": "1,015 stars this week"
+      "stars": "18,951",
+      "momentum": "945 stars this week"
     },
     {
       "fullName": "obsidianmd/obsidian-skills",
       "url": "https://github.com/obsidianmd/obsidian-skills",
       "description": "Teach your agent to use Obsidian and open formats including Markdown, Bases, JSON Canvas.",
       "language": "Shell",
-      "stars": "55,744",
-      "momentum": "1,935 stars this week"
+      "stars": "56,017",
+      "momentum": "2,082 stars this week"
     },
     {
       "fullName": "dream-num/univer",
       "url": "https://github.com/dream-num/univer",
       "description": "Build your own AI office with Univer Office SDK. Bring editing, calculation, collaboration, and file processing into your product for people and AI agents. Built on an extensible open-source core.",
       "language": "TypeScript",
-      "stars": "32,379",
-      "momentum": "826 stars this week"
+      "stars": "32,467",
+      "momentum": "731 stars this week"
     },
     {
       "fullName": "sponsors/kajisho5",
       "url": "https://github.com/sponsors/kajisho5",
       "description": "Local video editor for coding agents: 41 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.",
       "language": "Python",
-      "stars": "13,546",
-      "momentum": "2,804 stars this week"
+      "stars": "13,931",
+      "momentum": "2,675 stars this week"
     }
   ]
 }
