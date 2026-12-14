@@ -5,96 +5,96 @@
       "url": "https://github.com/sponsors/mksglu",
       "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
       "language": "JavaScript",
-      "stars": "38,053",
-      "momentum": "1,274 stars today"
-    },
-    {
-      "fullName": "sponsors/zed-industries",
-      "url": "https://github.com/sponsors/zed-industries",
-      "description": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
-      "language": "Rust",
-      "stars": "6,111",
-      "momentum": "649 stars today"
-    },
-    {
-      "fullName": "langbot-app/LangBot",
-      "url": "https://github.com/langbot-app/LangBot",
-      "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
-      "language": "Python",
-      "stars": "24,041",
-      "momentum": "927 stars today"
-    },
-    {
-      "fullName": "BaaRai/ARTEX",
-      "url": "https://github.com/BaaRai/ARTEX",
-      "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
-      "language": "Go",
-      "stars": "39,441",
-      "momentum": "1,090 stars today"
-    },
-    {
-      "fullName": "PathOfBuildingCommunity/PathOfBuilding-PoE2",
-      "url": "https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2",
-      "description": "",
-      "language": "Lua",
-      "stars": "2,209",
-      "momentum": "108 stars today"
-    },
-    {
-      "fullName": "cloudflare/security-audit-skill",
-      "url": "https://github.com/cloudflare/security-audit-skill",
-      "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
-      "language": "JavaScript",
-      "stars": "86,406",
-      "momentum": "1,416 stars today"
-    },
-    {
-      "fullName": "koala73/worldmonitor",
-      "url": "https://github.com/koala73/worldmonitor",
-      "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
-      "language": "TypeScript",
-      "stars": "93,634",
-      "momentum": "607 stars today"
-    },
-    {
-      "fullName": "CopilotKit/OpenBot",
-      "url": "https://github.com/CopilotKit/OpenBot",
-      "description": "The open, self-hostable alternative to closed AI bots. Production-ready, fully customizable, and plugs into every stack: any agent, any model, any tool.",
-      "language": "TypeScript",
-      "stars": "15,576",
-      "momentum": "229 stars today"
-    },
-    {
-      "fullName": "NousResearch/hermes-agent",
-      "url": "https://github.com/NousResearch/hermes-agent",
-      "description": "The agent that grows with you",
-      "language": "Python",
-      "stars": "271,211",
-      "momentum": "342 stars today"
+      "stars": "39,315",
+      "momentum": "1,059 stars today"
     },
     {
       "fullName": "sponsors/DietrichGebert",
       "url": "https://github.com/sponsors/DietrichGebert",
       "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
       "language": "JavaScript",
-      "stars": "210,810",
-      "momentum": "1,109 stars today"
+      "stars": "212,241",
+      "momentum": "1,316 stars today"
     },
     {
-      "fullName": "weave-os/router",
-      "url": "https://github.com/weave-os/router",
-      "description": "Model router for agentic systems. Routes every prompt to the right model in <50ms. Cut costs 40-70% with just an endpoint change.",
-      "language": "Go",
-      "stars": "6,349",
-      "momentum": "293 stars today"
+      "fullName": "cloudflare/security-audit-skill",
+      "url": "https://github.com/cloudflare/security-audit-skill",
+      "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
+      "language": "JavaScript",
+      "stars": "87,165",
+      "momentum": "820 stars today"
     },
     {
       "fullName": "twobirdsfly/Hentai-Park",
       "url": "https://github.com/twobirdsfly/Hentai-Park",
       "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
       "language": "TypeScript",
-      "stars": "10,089",
-      "momentum": "1,618 stars today"
+      "stars": "12,343",
+      "momentum": "1,646 stars today"
+    },
+    {
+      "fullName": "koala73/worldmonitor",
+      "url": "https://github.com/koala73/worldmonitor",
+      "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+      "language": "TypeScript",
+      "stars": "94,312",
+      "momentum": "604 stars today"
+    },
+    {
+      "fullName": "KeygraphHQ/shannon",
+      "url": "https://github.com/KeygraphHQ/shannon",
+      "description": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
+      "language": "TypeScript",
+      "stars": "53,535",
+      "momentum": "83 stars today"
+    },
+    {
+      "fullName": "sponsors/AlexsJones",
+      "url": "https://github.com/sponsors/AlexsJones",
+      "description": "Hundreds of models & providers. One command to find what runs on your hardware.",
+      "language": "Rust",
+      "stars": "40,304",
+      "momentum": "202 stars today"
+    },
+    {
+      "fullName": "NousResearch/hermes-agent",
+      "url": "https://github.com/NousResearch/hermes-agent",
+      "description": "The agent that grows with you",
+      "language": "Python",
+      "stars": "271,754",
+      "momentum": "576 stars today"
+    },
+    {
+      "fullName": "shiyu-coder/Kronos",
+      "url": "https://github.com/shiyu-coder/Kronos",
+      "description": "Kronos: A Foundation Model for the Language of Financial Markets",
+      "language": "Python",
+      "stars": "49,137",
+      "momentum": "67 stars today"
+    },
+    {
+      "fullName": "MervinPraison/PraisonAI",
+      "url": "https://github.com/MervinPraison/PraisonAI",
+      "description": "Private AI agents for highly regulated teams, and for anyone who wants AI on their own computer. Open-source Python agent framework that runs fully offline.",
+      "language": "Python",
+      "stars": "10,355",
+      "momentum": "31 stars today"
+    },
+    {
+      "fullName": "antoniaci/blackbird",
+      "url": "https://github.com/antoniaci/blackbird",
+      "description": "An OSINT tool to search for accounts by username and email in social networks.",
+      "language": "Python",
+      "stars": "10,971",
+      "momentum": "67 stars today"
+    },
+    {
+      "fullName": "sponsors/abhinavxd",
+      "url": "https://github.com/sponsors/abhinavxd",
+      "description": "Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot.",
+      "language": "Go",
+      "stars": "4,319",
+      "momentum": "134 stars today"
     }
   ],
   "weekly": [
@@ -103,120 +103,120 @@
       "url": "https://github.com/magnitudedev/magnitude",
       "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
       "language": "Rust",
-      "stars": "18,506",
-      "momentum": "8,325 stars this week"
+      "stars": "19,126",
+      "momentum": "8,800 stars this week"
     },
     {
-      "fullName": "sponsors/jesdga95",
-      "url": "https://github.com/sponsors/jesdga95",
-      "description": "Local inference engine optimized for NVIDIA Blackwell",
-      "language": "C++",
-      "stars": "6,505",
-      "momentum": "3,362 stars this week"
-    },
-    {
-      "fullName": "BitterSecurity/Decepticon",
-      "url": "https://github.com/BitterSecurity/Decepticon",
-      "description": "Autonomous Hacking Agent for Red Team",
+      "fullName": "RinDig/icm-architect",
+      "url": "https://github.com/RinDig/icm-architect",
+      "description": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
       "language": "Python",
-      "stars": "11,319",
-      "momentum": "3,784 stars this week"
+      "stars": "12,058",
+      "momentum": "5,251 stars this week"
     },
     {
       "fullName": "langbot-app/LangBot",
       "url": "https://github.com/langbot-app/LangBot",
-      "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
+      "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
       "language": "Python",
-      "stars": "24,041",
-      "momentum": "4,248 stars this week"
-    },
-    {
-      "fullName": "thesysdev/openui",
-      "url": "https://github.com/thesysdev/openui",
-      "description": "The Open Standard for Generative UI",
-      "language": "TypeScript",
-      "stars": "23,187",
-      "momentum": "5,302 stars this week"
-    },
-    {
-      "fullName": "sponsors/Niko1221",
-      "url": "https://github.com/sponsors/Niko1221",
-      "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
-      "language": "C++",
-      "stars": "61,755",
-      "momentum": "9,798 stars this week"
-    },
-    {
-      "fullName": "andrewyng/openworker",
-      "url": "https://github.com/andrewyng/openworker",
-      "description": "",
-      "language": "Python",
-      "stars": "23,360",
-      "momentum": "2,656 stars this week"
-    },
-    {
-      "fullName": "sponsors/Infisical",
-      "url": "https://github.com/sponsors/Infisical",
-      "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
-      "language": "TypeScript",
-      "stars": "33,913",
-      "momentum": "2,254 stars this week"
-    },
-    {
-      "fullName": "stablyai/orca",
-      "url": "https://github.com/stablyai/orca",
-      "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
-      "language": "TypeScript",
-      "stars": "178,099",
-      "momentum": "19,818 stars this week"
+      "stars": "24,505",
+      "momentum": "4,981 stars this week"
     },
     {
       "fullName": "sponsors/mksglu",
       "url": "https://github.com/sponsors/mksglu",
       "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
       "language": "JavaScript",
-      "stars": "38,054",
-      "momentum": "2,655 stars this week"
+      "stars": "39,315",
+      "momentum": "3,596 stars this week"
     },
     {
-      "fullName": "jundot/omlx",
-      "url": "https://github.com/jundot/omlx",
-      "description": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
+      "fullName": "sponsors/jesdga95",
+      "url": "https://github.com/sponsors/jesdga95",
+      "description": "Local inference engine optimized for NVIDIA Blackwell",
+      "language": "C++",
+      "stars": "6,848",
+      "momentum": "3,397 stars this week"
+    },
+    {
+      "fullName": "BitterSecurity/Decepticon",
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "description": "Autonomous Hacking Agent for Red Team",
       "language": "Python",
-      "stars": "25,595",
-      "momentum": "1,245 stars this week"
+      "stars": "12,186",
+      "momentum": "3,924 stars this week"
     },
     {
-      "fullName": "sponsors/VoltAgent",
-      "url": "https://github.com/sponsors/VoltAgent",
-      "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
-      "language": "",
-      "stars": "139,761",
-      "momentum": "5,515 stars this week"
+      "fullName": "thesysdev/openui",
+      "url": "https://github.com/thesysdev/openui",
+      "description": "The Open Standard for Generative UI",
+      "language": "TypeScript",
+      "stars": "23,447",
+      "momentum": "4,643 stars this week"
+    },
+    {
+      "fullName": "sponsors/Niko1221",
+      "url": "https://github.com/sponsors/Niko1221",
+      "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
+      "language": "C++",
+      "stars": "62,765",
+      "momentum": "9,653 stars this week"
+    },
+    {
+      "fullName": "koala73/worldmonitor",
+      "url": "https://github.com/koala73/worldmonitor",
+      "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+      "language": "TypeScript",
+      "stars": "94,312",
+      "momentum": "2,340 stars this week"
+    },
+    {
+      "fullName": "stablyai/orca",
+      "url": "https://github.com/stablyai/orca",
+      "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+      "language": "TypeScript",
+      "stars": "180,414",
+      "momentum": "19,830 stars this week"
+    },
+    {
+      "fullName": "andrewyng/openworker",
+      "url": "https://github.com/andrewyng/openworker",
+      "description": "",
+      "language": "Python",
+      "stars": "23,492",
+      "momentum": "2,385 stars this week"
     },
     {
       "fullName": "sponsors/PurpleDoubleD",
       "url": "https://github.com/sponsors/PurpleDoubleD",
       "description": "The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.",
       "language": "TypeScript",
-      "stars": "8,234",
-      "momentum": "3,177 stars this week"
+      "stars": "8,675",
+      "momentum": "3,362 stars this week"
+    },
+    {
+      "fullName": "sponsors/Infisical",
+      "url": "https://github.com/sponsors/Infisical",
+      "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
+      "language": "TypeScript",
+      "stars": "34,030",
+      "momentum": "1,735 stars this week"
     },
     {
       "fullName": "sponsors/unslothai",
       "url": "https://github.com/sponsors/unslothai",
       "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
       "language": "Python",
-      "stars": "83,705",
-      "momentum": "2,659 stars this week"
+      "stars": "83,885",
+      "momentum": "2,418 stars this week"
     },
     {
-      "fullName": "bitcoin/bitcoin",
-      "url": "https://github.com/bitcoin/bitcoin",
-      "description": "Bitcoin Core integration/staging tree",
-      "language": "C++",
-      "stars": "92,402",
-      "momentum": "1,291 stars this week"
+      "fullName": "sponsors/jackwener",
+      "url": "https://github.com/sponsors/jackwener",
+      "description": "Make Any Website your CLI & automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives.",
+      "language": "JavaScript",
+      "stars": "33,355",
+      "momentum": "1,483 stars this week"
     }
   ]
 }
