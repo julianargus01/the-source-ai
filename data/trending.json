@@ -1,100 +1,108 @@
 {
   "daily": [
     {
+      "fullName": "heygen-com/hyperframes",
+      "url": "https://github.com/heygen-com/hyperframes",
+      "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
+      "language": "TypeScript",
+      "stars": "105,598",
+      "momentum": "1,514 stars today"
+    },
+    {
       "fullName": "sponsors/mksglu",
       "url": "https://github.com/sponsors/mksglu",
       "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
       "language": "JavaScript",
-      "stars": "39,315",
-      "momentum": "1,059 stars today"
-    },
-    {
-      "fullName": "sponsors/DietrichGebert",
-      "url": "https://github.com/sponsors/DietrichGebert",
-      "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
-      "language": "JavaScript",
-      "stars": "212,241",
-      "momentum": "1,316 stars today"
-    },
-    {
-      "fullName": "cloudflare/security-audit-skill",
-      "url": "https://github.com/cloudflare/security-audit-skill",
-      "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
-      "language": "JavaScript",
-      "stars": "87,165",
-      "momentum": "820 stars today"
-    },
-    {
-      "fullName": "twobirdsfly/Hentai-Park",
-      "url": "https://github.com/twobirdsfly/Hentai-Park",
-      "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
-      "language": "TypeScript",
-      "stars": "12,343",
-      "momentum": "1,646 stars today"
-    },
-    {
-      "fullName": "koala73/worldmonitor",
-      "url": "https://github.com/koala73/worldmonitor",
-      "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
-      "language": "TypeScript",
-      "stars": "94,312",
-      "momentum": "604 stars today"
-    },
-    {
-      "fullName": "KeygraphHQ/shannon",
-      "url": "https://github.com/KeygraphHQ/shannon",
-      "description": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
-      "language": "TypeScript",
-      "stars": "53,535",
-      "momentum": "83 stars today"
-    },
-    {
-      "fullName": "sponsors/AlexsJones",
-      "url": "https://github.com/sponsors/AlexsJones",
-      "description": "Hundreds of models & providers. One command to find what runs on your hardware.",
-      "language": "Rust",
-      "stars": "40,304",
-      "momentum": "202 stars today"
-    },
-    {
-      "fullName": "NousResearch/hermes-agent",
-      "url": "https://github.com/NousResearch/hermes-agent",
-      "description": "The agent that grows with you",
-      "language": "Python",
-      "stars": "271,754",
-      "momentum": "576 stars today"
-    },
-    {
-      "fullName": "shiyu-coder/Kronos",
-      "url": "https://github.com/shiyu-coder/Kronos",
-      "description": "Kronos: A Foundation Model for the Language of Financial Markets",
-      "language": "Python",
-      "stars": "49,137",
-      "momentum": "67 stars today"
-    },
-    {
-      "fullName": "MervinPraison/PraisonAI",
-      "url": "https://github.com/MervinPraison/PraisonAI",
-      "description": "Private AI agents for highly regulated teams, and for anyone who wants AI on their own computer. Open-source Python agent framework that runs fully offline.",
-      "language": "Python",
-      "stars": "10,355",
-      "momentum": "31 stars today"
-    },
-    {
-      "fullName": "antoniaci/blackbird",
-      "url": "https://github.com/antoniaci/blackbird",
-      "description": "An OSINT tool to search for accounts by username and email in social networks.",
-      "language": "Python",
-      "stars": "10,971",
-      "momentum": "67 stars today"
+      "stars": "40,761",
+      "momentum": "1,527 stars today"
     },
     {
       "fullName": "sponsors/abhinavxd",
       "url": "https://github.com/sponsors/abhinavxd",
       "description": "Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot.",
       "language": "Go",
-      "stars": "4,319",
-      "momentum": "134 stars today"
+      "stars": "5,243",
+      "momentum": "768 stars today"
+    },
+    {
+      "fullName": "horizon-rust/horizon",
+      "url": "https://github.com/horizon-rust/horizon",
+      "description": "Minecraft 26.3 rewritten in Rust.",
+      "language": "Rust",
+      "stars": "13,396",
+      "momentum": "85 stars today"
+    },
+    {
+      "fullName": "openai/skills",
+      "url": "https://github.com/openai/skills",
+      "description": "Skills Catalog for Codex",
+      "language": "Python",
+      "stars": "30,110",
+      "momentum": "95 stars today"
+    },
+    {
+      "fullName": "Alishahryar1/free-claude-code",
+      "url": "https://github.com/Alishahryar1/free-claude-code",
+      "description": "Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)",
+      "language": "Python",
+      "stars": "80,307",
+      "momentum": "496 stars today"
+    },
+    {
+      "fullName": "twobirdsfly/Hentai-Park",
+      "url": "https://github.com/twobirdsfly/Hentai-Park",
+      "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
+      "language": "TypeScript",
+      "stars": "16,368",
+      "momentum": "3,377 stars today"
+    },
+    {
+      "fullName": "sponsors/AlexsJones",
+      "url": "https://github.com/sponsors/AlexsJones",
+      "description": "Hundreds of models & providers. One command to find what runs on your hardware.",
+      "language": "Rust",
+      "stars": "41,003",
+      "momentum": "547 stars today"
+    },
+    {
+      "fullName": "KeygraphHQ/shannon",
+      "url": "https://github.com/KeygraphHQ/shannon",
+      "description": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
+      "language": "TypeScript",
+      "stars": "54,350",
+      "momentum": "673 stars today"
+    },
+    {
+      "fullName": "NousResearch/hermes-agent",
+      "url": "https://github.com/NousResearch/hermes-agent",
+      "description": "The agent that grows with you",
+      "language": "Python",
+      "stars": "272,540",
+      "momentum": "671 stars today"
+    },
+    {
+      "fullName": "qbittorrent/qBittorrent",
+      "url": "https://github.com/qbittorrent/qBittorrent",
+      "description": "qBittorrent BitTorrent client",
+      "language": "C++",
+      "stars": "42,729",
+      "momentum": "45 stars today"
+    },
+    {
+      "fullName": "openai/openai-cookbook",
+      "url": "https://github.com/openai/openai-cookbook",
+      "description": "Examples and guides for using the OpenAI API",
+      "language": "Jupyter Notebook",
+      "stars": "78,308",
+      "momentum": "61 stars today"
+    },
+    {
+      "fullName": "Genymobile/scrcpy",
+      "url": "https://github.com/Genymobile/scrcpy",
+      "description": "Display and control your Android device",
+      "language": "C",
+      "stars": "158,115",
+      "momentum": "174 stars today"
     }
   ],
   "weekly": [
@@ -103,120 +111,120 @@
       "url": "https://github.com/magnitudedev/magnitude",
       "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
       "language": "Rust",
-      "stars": "19,126",
-      "momentum": "8,800 stars this week"
-    },
-    {
-      "fullName": "RinDig/icm-architect",
-      "url": "https://github.com/RinDig/icm-architect",
-      "description": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
-      "language": "Python",
-      "stars": "12,058",
-      "momentum": "5,251 stars this week"
-    },
-    {
-      "fullName": "langbot-app/LangBot",
-      "url": "https://github.com/langbot-app/LangBot",
-      "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
-      "language": "Python",
-      "stars": "24,505",
-      "momentum": "4,981 stars this week"
+      "stars": "20,041",
+      "momentum": "8,440 stars this week"
     },
     {
       "fullName": "sponsors/mksglu",
       "url": "https://github.com/sponsors/mksglu",
       "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
       "language": "JavaScript",
-      "stars": "39,315",
-      "momentum": "3,596 stars this week"
+      "stars": "40,761",
+      "momentum": "4,998 stars this week"
     },
     {
-      "fullName": "sponsors/jesdga95",
-      "url": "https://github.com/sponsors/jesdga95",
-      "description": "Local inference engine optimized for NVIDIA Blackwell",
-      "language": "C++",
-      "stars": "6,848",
-      "momentum": "3,397 stars this week"
+      "fullName": "langbot-app/LangBot",
+      "url": "https://github.com/langbot-app/LangBot",
+      "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
+      "language": "Python",
+      "stars": "24,925",
+      "momentum": "5,089 stars this week"
+    },
+    {
+      "fullName": "RinDig/icm-architect",
+      "url": "https://github.com/RinDig/icm-architect",
+      "description": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
+      "language": "Python",
+      "stars": "12,551",
+      "momentum": "4,326 stars this week"
     },
     {
       "fullName": "BitterSecurity/Decepticon",
       "url": "https://github.com/BitterSecurity/Decepticon",
       "description": "Autonomous Hacking Agent for Red Team",
       "language": "Python",
-      "stars": "12,186",
-      "momentum": "3,924 stars this week"
+      "stars": "14,503",
+      "momentum": "4,770 stars this week"
     },
     {
-      "fullName": "thesysdev/openui",
-      "url": "https://github.com/thesysdev/openui",
-      "description": "The Open Standard for Generative UI",
-      "language": "TypeScript",
-      "stars": "23,447",
-      "momentum": "4,643 stars this week"
-    },
-    {
-      "fullName": "sponsors/Niko1221",
-      "url": "https://github.com/sponsors/Niko1221",
-      "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
+      "fullName": "sponsors/jesdga95",
+      "url": "https://github.com/sponsors/jesdga95",
+      "description": "Local inference engine optimized for NVIDIA Blackwell",
       "language": "C++",
-      "stars": "62,765",
-      "momentum": "9,653 stars this week"
+      "stars": "7,236",
+      "momentum": "3,262 stars this week"
     },
     {
       "fullName": "koala73/worldmonitor",
       "url": "https://github.com/koala73/worldmonitor",
       "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
       "language": "TypeScript",
-      "stars": "94,312",
-      "momentum": "2,340 stars this week"
+      "stars": "94,877",
+      "momentum": "3,140 stars this week"
     },
     {
       "fullName": "stablyai/orca",
       "url": "https://github.com/stablyai/orca",
       "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
       "language": "TypeScript",
-      "stars": "180,414",
-      "momentum": "19,830 stars this week"
+      "stars": "184,599",
+      "momentum": "20,076 stars this week"
     },
     {
-      "fullName": "andrewyng/openworker",
-      "url": "https://github.com/andrewyng/openworker",
-      "description": "",
-      "language": "Python",
-      "stars": "23,492",
-      "momentum": "2,385 stars this week"
+      "fullName": "sponsors/Niko1221",
+      "url": "https://github.com/sponsors/Niko1221",
+      "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
+      "language": "C++",
+      "stars": "63,869",
+      "momentum": "7,858 stars this week"
     },
     {
       "fullName": "sponsors/PurpleDoubleD",
       "url": "https://github.com/sponsors/PurpleDoubleD",
       "description": "The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.",
       "language": "TypeScript",
-      "stars": "8,675",
-      "momentum": "3,362 stars this week"
+      "stars": "9,168",
+      "momentum": "3,737 stars this week"
     },
     {
-      "fullName": "sponsors/Infisical",
-      "url": "https://github.com/sponsors/Infisical",
-      "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
+      "fullName": "thesysdev/openui",
+      "url": "https://github.com/thesysdev/openui",
+      "description": "The Open Standard for Generative UI",
       "language": "TypeScript",
-      "stars": "34,030",
-      "momentum": "1,735 stars this week"
+      "stars": "23,831",
+      "momentum": "3,628 stars this week"
     },
     {
       "fullName": "sponsors/unslothai",
       "url": "https://github.com/sponsors/unslothai",
-      "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
+      "description": "Local UI to run and train LLMs and diffusion models fast. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
       "language": "Python",
-      "stars": "83,885",
-      "momentum": "2,418 stars this week"
+      "stars": "84,103",
+      "momentum": "2,133 stars this week"
     },
     {
-      "fullName": "sponsors/jackwener",
-      "url": "https://github.com/sponsors/jackwener",
-      "description": "Make Any Website your CLI & automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives.",
-      "language": "JavaScript",
-      "stars": "33,355",
-      "momentum": "1,483 stars this week"
+      "fullName": "andrewyng/openworker",
+      "url": "https://github.com/andrewyng/openworker",
+      "description": "",
+      "language": "Python",
+      "stars": "23,615",
+      "momentum": "1,799 stars this week"
+    },
+    {
+      "fullName": "hindsightai/hindsight",
+      "url": "https://github.com/hindsightai/hindsight",
+      "description": "Hindsight: Agent Memory That Learns",
+      "language": "Python",
+      "stars": "73,483",
+      "momentum": "8,313 stars this week"
+    },
+    {
+      "fullName": "forcedotcom/sf-skills",
+      "url": "https://github.com/forcedotcom/sf-skills",
+      "description": "Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools.",
+      "language": "Python",
+      "stars": "1,650",
+      "momentum": "412 stars this week"
     }
   ]
 }
