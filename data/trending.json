@@ -5,120 +5,96 @@
       "url": "https://github.com/Thysrael/Horizon",
       "description": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达",
       "language": "Python",
-      "stars": "19,295",
-      "momentum": "1,295 stars today"
+      "stars": "20,757",
+      "momentum": "1,578 stars today"
     },
     {
       "fullName": "0x0funky/agent-sprite-forge",
       "url": "https://github.com/0x0funky/agent-sprite-forge",
       "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
       "language": "Python",
-      "stars": "7,885",
-      "momentum": "519 stars today"
+      "stars": "8,791",
+      "momentum": "770 stars today"
     },
     {
-      "fullName": "nextlevelbuilder/ui-ux-pro-max-skill",
-      "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
-      "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+      "fullName": "Panniantong/Agent-Reach",
+      "url": "https://github.com/Panniantong/Agent-Reach",
+      "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
       "language": "Python",
-      "stars": "172,697",
-      "momentum": "1,280 stars today"
-    },
-    {
-      "fullName": "google/or-tools",
-      "url": "https://github.com/google/or-tools",
-      "description": "Google's Operations Research tools:",
-      "language": "C++",
-      "stars": "15,141",
-      "momentum": "247 stars today"
-    },
-    {
-      "fullName": "kalil0321/reverse-api-engineer",
-      "url": "https://github.com/kalil0321/reverse-api-engineer",
-      "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
-      "language": "Python",
-      "stars": "12,535",
-      "momentum": "1,377 stars today"
-    },
-    {
-      "fullName": "anthropics/claude-code-action",
-      "url": "https://github.com/anthropics/claude-code-action",
-      "description": "",
-      "language": "TypeScript",
-      "stars": "10,937",
-      "momentum": "251 stars today"
-    },
-    {
-      "fullName": "thesysdev/openui",
-      "url": "https://github.com/thesysdev/openui",
-      "description": "The Open Standard for Generative UI",
-      "language": "TypeScript",
-      "stars": "26,605",
-      "momentum": "910 stars today"
-    },
-    {
-      "fullName": "alibaba/open-code-review",
-      "url": "https://github.com/alibaba/open-code-review",
-      "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
-      "language": "Go",
-      "stars": "61,747",
-      "momentum": "437 stars today"
-    },
-    {
-      "fullName": "google-gemini/demolab",
-      "url": "https://github.com/google-gemini/demolab",
-      "description": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
-      "language": "JavaScript",
-      "stars": "10,665",
-      "momentum": "736 stars today"
-    },
-    {
-      "fullName": "future-agi/future-agi",
-      "url": "https://github.com/future-agi/future-agi",
-      "description": "Open-source, end-to-end platform for evaluating, observing, and improving LLM and AI agent applications. Tracing · Evals · Simulations · Datasets · Gateway · Guardrails. Self-hostable. Apache 2.0.",
-      "language": "Python",
-      "stars": "6,330",
-      "momentum": "698 stars today"
+      "stars": "126,343",
+      "momentum": "1,925 stars today"
     },
     {
       "fullName": "sergebulaev/linkedin-skills",
       "url": "https://github.com/sergebulaev/linkedin-skills",
       "description": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.",
       "language": "Python",
-      "stars": "7,099",
-      "momentum": "214 stars today"
+      "stars": "7,855",
+      "momentum": "679 stars today"
     },
     {
-      "fullName": "meta/astryx",
-      "url": "https://github.com/meta/astryx",
-      "description": "An open source design system that's fully customizable and agent ready",
-      "language": "TypeScript",
-      "stars": "37,733",
-      "momentum": "230 stars today"
-    },
-    {
-      "fullName": "RxinnotRstar/Rxinns-video-museum",
-      "url": "https://github.com/RxinnotRstar/Rxinns-video-museum",
-      "description": "收录某些奇怪的视频。",
-      "language": "JavaScript",
-      "stars": "6,259",
-      "momentum": "1,526 stars today"
+      "fullName": "google/or-tools",
+      "url": "https://github.com/google/or-tools",
+      "description": "Google's Operations Research tools:",
+      "language": "C++",
+      "stars": "15,837",
+      "momentum": "645 stars today"
     },
     {
       "fullName": "opendatalab/MinerU",
       "url": "https://github.com/opendatalab/MinerU",
       "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
       "language": "Python",
-      "stars": "86,077",
-      "momentum": "51 stars today"
+      "stars": "86,997",
+      "momentum": "962 stars today"
     },
     {
-      "fullName": "agegr/pi-web",
-      "url": "https://github.com/agegr/pi-web",
-      "description": "Web UI for the pi coding agent",
+      "fullName": "google-gemini/demolab",
+      "url": "https://github.com/google-gemini/demolab",
+      "description": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
+      "language": "JavaScript",
+      "stars": "11,182",
+      "momentum": "505 stars today"
+    },
+    {
+      "fullName": "openai/whisper",
+      "url": "https://github.com/openai/whisper",
+      "description": "Robust Speech Recognition via Large-Scale Weak Supervision",
+      "language": "Python",
+      "stars": "116,133",
+      "momentum": "249 stars today"
+    },
+    {
+      "fullName": "yushui2022/Moltskin-Browser",
+      "url": "https://github.com/yushui2022/Moltskin-Browser",
+      "description": "Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravity & MCP).",
+      "language": "Python",
+      "stars": "1,020",
+      "momentum": "227 stars today"
+    },
+    {
+      "fullName": "HeyPuter/everything",
+      "url": "https://github.com/HeyPuter/everything",
+      "description": "We're rebuilding and open-sourcing the world’s software from scratch.",
+      "language": "JavaScript",
+      "stars": "13,915",
+      "momentum": "1,465 stars today"
+    },
+    {
+      "fullName": "lusor-ai/lusor",
+      "url": "https://github.com/lusor-ai/lusor",
+      "description": "Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale.",
       "language": "TypeScript",
-      "stars": "9,268",
-      "momentum": "126 stars today"
+      "stars": "1,555",
+      "momentum": "46 stars today"
+    },
+    {
+      "fullName": "NVIDIA/warp",
+      "url": "https://github.com/NVIDIA/warp",
+      "description": "A Python framework for GPU-accelerated simulation, robotics, and machine learning.",
+      "language": "Python",
+      "stars": "7,952",
+      "momentum": "208 stars today"
     }
   ],
   "weekly": [
@@ -127,120 +103,120 @@
       "url": "https://github.com/google/GNM",
       "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
       "language": "Python",
-      "stars": "10,109",
-      "momentum": "7,767 stars this week"
+      "stars": "10,480",
+      "momentum": "7,764 stars this week"
+    },
+    {
+      "fullName": "openhackai/OpenHack",
+      "url": "https://github.com/openhackai/OpenHack",
+      "description": "The #1 Open Source Pentest Harness",
+      "language": "TypeScript",
+      "stars": "6,161",
+      "momentum": "3,738 stars this week"
     },
     {
       "fullName": "sponsors/Leonxlnx",
       "url": "https://github.com/sponsors/Leonxlnx",
       "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
       "language": "TypeScript",
-      "stars": "13,549",
-      "momentum": "9,306 stars this week"
-    },
-    {
-      "fullName": "kalil0321/reverse-api-engineer",
-      "url": "https://github.com/kalil0321/reverse-api-engineer",
-      "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
-      "language": "Python",
-      "stars": "12,535",
-      "momentum": "4,978 stars this week"
-    },
-    {
-      "fullName": "deepseek-ai/3FS",
-      "url": "https://github.com/deepseek-ai/3FS",
-      "description": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
-      "language": "C++",
-      "stars": "12,869",
-      "momentum": "2,137 stars this week"
-    },
-    {
-      "fullName": "sponsors/fastrepl",
-      "url": "https://github.com/sponsors/fastrepl",
-      "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
-      "language": "Rust",
-      "stars": "14,632",
-      "momentum": "4,169 stars this week"
-    },
-    {
-      "fullName": "NVIDIA/garak",
-      "url": "https://github.com/NVIDIA/garak",
-      "description": "the LLM vulnerability scanner",
-      "language": "Python",
-      "stars": "13,325",
-      "momentum": "2,675 stars this week"
-    },
-    {
-      "fullName": "HKUDS/Vibe-Trading",
-      "url": "https://github.com/HKUDS/Vibe-Trading",
-      "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
-      "language": "Python",
-      "stars": "43,891",
-      "momentum": "3,482 stars this week"
-    },
-    {
-      "fullName": "sponsors/sickn33",
-      "url": "https://github.com/sponsors/sickn33",
-      "description": "3,967+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
-      "language": "Python",
-      "stars": "55,182",
-      "momentum": "3,351 stars this week"
+      "stars": "14,244",
+      "momentum": "8,807 stars this week"
     },
     {
       "fullName": "Thysrael/Horizon",
       "url": "https://github.com/Thysrael/Horizon",
       "description": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达",
       "language": "Python",
-      "stars": "19,295",
-      "momentum": "2,685 stars this week"
+      "stars": "20,758",
+      "momentum": "2,691 stars this week"
     },
     {
-      "fullName": "immich-app/immich",
-      "url": "https://github.com/immich-app/immich",
-      "description": "High performance self-hosted photo and video management solution.",
-      "language": "TypeScript",
-      "stars": "124,239",
-      "momentum": "2,295 stars this week"
+      "fullName": "deepseek-ai/3FS",
+      "url": "https://github.com/deepseek-ai/3FS",
+      "description": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
+      "language": "C++",
+      "stars": "12,947",
+      "momentum": "2,021 stars this week"
     },
     {
-      "fullName": "shanraisshan/claude-code-best-practice",
-      "url": "https://github.com/shanraisshan/claude-code-best-practice",
-      "description": "from vibe coding to agentic engineering - practice makes claude perfect",
-      "language": "HTML",
-      "stars": "76,087",
-      "momentum": "2,788 stars this week"
-    },
-    {
-      "fullName": "Ray-lea/Argus",
-      "url": "https://github.com/Ray-lea/Argus",
-      "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
-      "language": "Rust",
-      "stars": "38,458",
-      "momentum": "11,506 stars this week"
-    },
-    {
-      "fullName": "sponsors/hacksider",
-      "url": "https://github.com/sponsors/hacksider",
-      "description": "real time face swap and one-click video deepfake with only a single image",
+      "fullName": "kalil0321/reverse-api-engineer",
+      "url": "https://github.com/kalil0321/reverse-api-engineer",
+      "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
       "language": "Python",
-      "stars": "102,411",
-      "momentum": "2,749 stars this week"
+      "stars": "13,744",
+      "momentum": "6,164 stars this week"
+    },
+    {
+      "fullName": "sponsors/fastrepl",
+      "url": "https://github.com/sponsors/fastrepl",
+      "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+      "language": "Rust",
+      "stars": "14,845",
+      "momentum": "3,827 stars this week"
+    },
+    {
+      "fullName": "sponsors/sickn33",
+      "url": "https://github.com/sponsors/sickn33",
+      "description": "3,978+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+      "language": "Python",
+      "stars": "55,400",
+      "momentum": "3,392 stars this week"
+    },
+    {
+      "fullName": "HKUDS/Vibe-Trading",
+      "url": "https://github.com/HKUDS/Vibe-Trading",
+      "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
+      "language": "Python",
+      "stars": "44,244",
+      "momentum": "3,586 stars this week"
     },
     {
       "fullName": "mlflow/mlflow",
       "url": "https://github.com/mlflow/mlflow",
       "description": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.",
       "language": "Python",
-      "stars": "30,497",
-      "momentum": "934 stars this week"
+      "stars": "30,611",
+      "momentum": "1,207 stars this week"
+    },
+    {
+      "fullName": "sponsors/hacksider",
+      "url": "https://github.com/sponsors/hacksider",
+      "description": "real time face swap and one-click video deepfake with only a single image",
+      "language": "Python",
+      "stars": "102,619",
+      "momentum": "2,782 stars this week"
+    },
+    {
+      "fullName": "NVIDIA/garak",
+      "url": "https://github.com/NVIDIA/garak",
+      "description": "the LLM vulnerability scanner",
+      "language": "Python",
+      "stars": "13,466",
+      "momentum": "2,811 stars this week"
+    },
+    {
+      "fullName": "immich-app/immich",
+      "url": "https://github.com/immich-app/immich",
+      "description": "High performance self-hosted photo and video management solution.",
+      "language": "TypeScript",
+      "stars": "124,448",
+      "momentum": "2,331 stars this week"
+    },
+    {
+      "fullName": "Ray-lea/Argus",
+      "url": "https://github.com/Ray-lea/Argus",
+      "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
+      "language": "Rust",
+      "stars": "39,733",
+      "momentum": "11,333 stars this week"
     },
     {
       "fullName": "Jakubantalik/transitions.dev",
       "url": "https://github.com/Jakubantalik/transitions.dev",
-      "description": "UI motion agent, a library of 66+ crafted transitions, skills that fits your workflow.",
+      "description": "UI motion agent, a library of 66 crafted transitions, and skills that fit your workflow.",
       "language": "HTML",
-      "stars": "8,144",
-      "momentum": "1,047 stars this week"
+      "stars": "8,335",
+      "momentum": "1,165 stars this week"
     }
   ]
 }
